@@ -24,6 +24,7 @@ It is plug and play App to use in any web application.
     </dependency>
 
 
+Access the web app like http://localhost:8080/myapp/runtimLogger
 
 
 ![screen](https://github.com/srinidutt/log4jruntimelogger/blob/master/Snip20170313_3.png)
