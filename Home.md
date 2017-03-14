@@ -1,9 +1,10 @@
 Welcome to the log4jruntimelogger wiki!
 
 It is plug and play App to use in any web application.
-How to use: 
 
-**In Web.xml : **
+**How to use: **
+
+**In Web.xml: **
 
 <servlet>
         <servlet-name>RunTimeLoggerServlet</servlet-name>
