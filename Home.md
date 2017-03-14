@@ -4,6 +4,7 @@ It is plug and play App to use in any web application.
 How to use: 
 
 **In Web.xml : **
+
 <servlet>
         <servlet-name>RunTimeLoggerServlet</servlet-name>
         <servlet-class>com.servlet.RunTimeLoggerServlet</servlet-class>
